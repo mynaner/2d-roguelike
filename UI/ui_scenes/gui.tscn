@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://bhpvx5cqagqo6"]
+
+[ext_resource type="Script" uid="uid://c76lpgqh1d2ln" path="res://UI/ui_scripts/gui.gd" id="1_bawq8"]
+[ext_resource type="Texture2D" uid="uid://bx5xtajb571nw" path="res://Sprites/HeartSpriteSheet.png" id="2_rhgod"]
+
+[node name="GUI" type="CanvasLayer"]
+script = ExtResource("1_bawq8")
+
+[node name="heart" type="Sprite2D" parent="."]
+position = Vector2(43, 34)
+scale = Vector2(3, 3)
+texture = ExtResource("2_rhgod")
+hframes = 5
+
+[node name="ammo" type="Label" parent="."]
+offset_left = 32.0
+offset_top = 77.0
+offset_right = 139.0
+offset_bottom = 119.0
+theme_override_font_sizes/font_size = 32
+text = "AMMO:"
+
+[node name="ammo_acount" type="Label" parent="."]
+offset_left = 162.0
+offset_top = 77.0
+offset_right = 202.0
+offset_bottom = 122.0
+theme_override_font_sizes/font_size = 32
+text = "0"

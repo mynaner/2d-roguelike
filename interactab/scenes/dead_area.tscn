@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3 uid="uid://bqeldxfmd3exu"]
+
+[ext_resource type="Script" uid="uid://cag6o13qfmj1q" path="res://interactab/interactabs_script/dead_area.gd" id="1_1kqo7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_062kh"]
+size = Vector2(130, 130)
+
+[node name="dead_area" type="Area2D"]
+collision_layer = 4
+script = ExtResource("1_1kqo7")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -65.0
+offset_top = -65.0
+offset_right = 65.0
+offset_bottom = 65.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.45887864, 0, 0.11892914, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_062kh")
+debug_color = Color(0.4435802, 0.46485698, 0.97001046, 0.41960785)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
